@@ -1,2 +1,0 @@
-python languageExcelToJson.py
-pause
